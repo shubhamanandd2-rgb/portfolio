@@ -1,0 +1,73 @@
+# Shubham Anand — Professional Profile
+
+## Identity
+
+Shubham Anand is a multidisciplinary designer based in Patna, Bihar, India. His primary professional identity is UI/UX Designer and Junior Product Designer. He has a Bachelor of Fine Arts background in Applied Art, and his design interests span product interfaces, graphic design, visual communication, 2D animation, motion graphics, 3D design, video editing, and photo editing.
+
+## Design approach
+
+His stated approach is to understand the underlying user problem, research and analyse existing experiences, explore possible solutions, create structured wireframes and user flows, develop clear interfaces and prototypes, and consider usability and validation before implementation. He values visual quality alongside clarity, accessibility, consistency, and usefulness.
+
+## Experience
+
+### UI/UX Design Intern — Jarurat Care Foundation
+
+The supplied profile and résumé describe work on the organisation's webpage and user-facing design problems, including interface exploration and visual and usability-focused design contributions. Employment dates and measurable outcomes were not supplied.
+
+### Freelance Graphic Designer & Video Editor — Independent Projects
+
+The supplied résumé describes graphic design and video editing deliverables for digital creators including Sunraybee, Peepoye, and BNFTV, plus visual design work for Loop Health. No employment dates, testimonials, or quantified outcomes were supplied.
+
+## Selected projects
+
+### Fieldzen
+
+Self-initiated B2B field-service operations product concept for electronics repair and service businesses. The concept explores service job management, technician coordination, job status visibility, job-completion evidence, invoicing, operational workflows, and possible GPS-based field visibility. It is a concept, not a commercially launched SaaS product. No launch metrics or validated outcomes were supplied.
+
+### LinkedIn UX Audit & Redesign
+
+Independent UX case study examining profile guidance, recruiter credibility, and job application status clarity. The supplied materials describe UX research, competitive review, wireframes, and interface redesign concepts. No quantified outcomes were supplied.
+
+### PhonePe UX Redesign
+
+Independent UX case study examining payment history clarity, feedback for pending transactions, customer support discoverability, and error recovery. The supplied materials describe redesign opportunities and UI concepts for common payment tasks. No quantified outcomes were supplied.
+
+## Skills
+
+- UX and product: user research, UX audits, heuristic evaluation, competitive analysis, user flows, information architecture, wireframing, UI design, interactive prototyping, and visual design.
+- Graphic and visual design: graphic design, brand identity, typography, layout and composition, social media design, photo editing, and visual storytelling.
+- Motion and 3D: 2D animation, motion graphics, video editing, 3D modelling, and 3D visualisation.
+- Front-end and data: HTML and CSS; JavaScript is a learning area. The supplied profile reports completed SQL learning, and ongoing Data Analytics study.
+
+## Software
+
+Figma, FigJam, Adobe Photoshop, Adobe Illustrator, Adobe After Effects, Adobe Premiere Pro, Blender 3D, Canva, Google Sheets, and Google Forms.
+
+## Education and learning
+
+- Bachelor of Fine Arts (BFA), Applied Art, College of Arts and Crafts, Patna, Bihar, 2022–2026.
+- Senior Secondary (Class XII), B.D. Public School, 2021, 87%.
+- Secondary (Class X), Gyan Niketan, 2019, 90%.
+- Two UI Design certifications completed on Udemy.
+- UI/UX design learning through Blearn School.
+- Data Analytics learning is ongoing; SQL learning is reported as completed.
+
+## Opportunities
+
+Shubham is open to full-time employment, internships, freelance projects, and professional collaborations. His listed opportunity areas include junior UI/UX, associate or junior product design, UI and visual design, graphic design, motion design, and 3D design.
+
+## Languages
+
+Hindi and English.
+
+## Contact and profiles
+
+- Email: shubhamanandd2@gmail.com
+- Location: Patna, Bihar, India
+- [LinkedIn](https://www.linkedin.com/in/shubham-anand-8481b7251/)
+- [Instagram](https://www.instagram.com/shubhamanand28/)
+- [Behance](https://www.behance.net/shubhamanand7)
+
+## Source accuracy
+
+This portfolio uses the supplied résumé and profile. It does not claim client testimonials, project performance metrics, validated outcomes, software mastery levels, or employment dates that were not included in those materials.

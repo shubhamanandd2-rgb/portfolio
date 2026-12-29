@@ -1,0 +1,27 @@
+# Shubham Anand — Portfolio
+
+> Personal portfolio of Shubham Anand, a multidisciplinary designer based in Patna, Bihar, India. His primary professional focus is UI/UX design and junior product design.
+
+## Portfolio
+
+- Main page: `/`
+- Résumé: `/files/Shubham-Anand-CV.pdf`
+- Contact: `mailto:shubhamanandd2@gmail.com`
+
+## Professional identity
+
+Shubham Anand is a UI/UX Designer and Junior Product Designer with a Bachelor of Fine Arts background in Applied Art. He combines visual communication with developing user-focused product design practice.
+
+## Selected work
+
+- Fieldzen — self-initiated B2B field-service operations product concept.
+- LinkedIn UX Audit & Redesign — independent UX case study.
+- PhonePe UX Redesign — independent UX case study.
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/shubham-anand-8481b7251/)
+- [Instagram](https://www.instagram.com/shubhamanand28/)
+- [Behance](https://www.behance.net/shubhamanand7)
+
+See `/llms-full.txt` for fuller, source-grounded context.
