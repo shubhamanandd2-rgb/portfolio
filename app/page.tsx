@@ -63,7 +63,7 @@ const projects = [
     id: "phonepe",
     number: "03",
     title: "PhonePe",
-    caseStudy: null,
+    caseStudy: "/files/PhonePe-Case-Study.pdf",
     category: "Independent UX case study",
     tone: "phonepe",
     descriptor: "Less uncertainty around a payment.",
