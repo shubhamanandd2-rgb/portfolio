@@ -186,6 +186,10 @@ img { display: block; max-width: 100%; }
 .payment-lines i:nth-child(2) { width: 72%; }.payment-lines i:nth-child(3) { width: 39%; }
 .project-meta { display: flex; justify-content: space-between; gap: 10px; margin-top: 17px; color: rgba(37,39,34,.75); font-size: 8px; }
 .project-card h3 { margin: 8px 0 2px; font-size: 32px; font-weight: 600; letter-spacing: -.07em; }
+.project-title-link { color: inherit; text-decoration: none; }
+.project-title-link:hover { color: var(--terracotta); }
+.project-title-link:focus-visible, .project-cover-link:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+.project-cover-link { position: absolute; z-index: 3; inset: 0; display: block; }
 .project-descriptor { margin: 0; font-family: var(--serif); font-size: 21px; font-style: italic; }
 .case-note { margin-top: 19px; border-top: 1px solid rgba(37,39,34,.28); border-bottom: 1px solid rgba(37,39,34,.28); }
 .case-note summary { display: flex; min-height: 44px; align-items: center; justify-content: space-between; cursor: pointer; list-style: none; font-family: var(--mono); font-size: 9px; letter-spacing: .055em; text-transform: uppercase; }
