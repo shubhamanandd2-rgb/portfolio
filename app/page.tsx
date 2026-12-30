@@ -1,5 +1,6 @@
 import Image from "next/image";
 import ExperienceEnhancements from "@/components/experience-enhancements";
+import WelcomeScreen from "@/components/welcome-screen";
 
 const portfolioSchema = {
   "@context": "https://schema.org",
@@ -77,6 +78,7 @@ const projects = [
 export default function Home() {
   return (
     <>
+      <WelcomeScreen />
       <ExperienceEnhancements />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(portfolioSchema) }} />
       <header className="site-header">
