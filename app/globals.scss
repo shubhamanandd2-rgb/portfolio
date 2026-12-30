@@ -77,6 +77,16 @@ img { display: block; max-width: 100%; }
   grid-template-rows: auto 1fr auto;
   padding: clamp(24px, 4vw, 56px);
 }
+.welcome-screen::before { animation: welcome-orbit-a 18s ease-in-out infinite alternate; }
+.welcome-screen::after { animation: welcome-orbit-b 21s ease-in-out infinite alternate; }
+.welcome-screen__top,
+.welcome-screen__footer { animation: welcome-rise .65s .08s both; }
+.welcome-screen__eyebrow { animation: welcome-rise .65s .12s both; }
+.welcome-screen__headline > span { animation: welcome-rise .75s .2s cubic-bezier(.2,.75,.2,1) both; }
+.welcome-screen__headline > em { animation: welcome-rise .8s .34s cubic-bezier(.2,.75,.2,1) both; }
+.welcome-screen__deck { animation: welcome-rise .65s .5s both; }
+.welcome-screen__note { animation: welcome-rise .65s .62s both; }
+.welcome-screen__enter { animation: welcome-fade .6s .72s both; }
 .welcome-screen__top, .welcome-screen__footer {
   position: relative;
   z-index: 1;
@@ -196,9 +206,37 @@ img { display: block; max-width: 100%; }
   .welcome-screen__enter { right: 22px; bottom: 72px; min-height: 44px; gap: 15px; font-size: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .welcome-screen::before,
+  .welcome-screen::after,
+  .welcome-screen__top,
+  .welcome-screen__footer,
+  .welcome-screen__eyebrow,
+  .welcome-screen__headline > span,
+  .welcome-screen__headline > em,
+  .welcome-screen__deck,
+  .welcome-screen__note,
+  .welcome-screen__enter {
+    animation: none;
+  }
   .welcome-screen__enter { transition: none; }
 }
 
+@keyframes welcome-rise {
+  from { opacity: 0; transform: translate3d(0, 14px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes welcome-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes welcome-orbit-a {
+  from { transform: translate(-50%, -50%) rotate(-24deg) scaleY(.58); }
+  to { transform: translate(-50%, -50%) rotate(-16deg) scaleY(.58); }
+}
+@keyframes welcome-orbit-b {
+  from { transform: translate(-50%, -50%) rotate(31deg) scaleY(.62); }
+  to { transform: translate(-50%, -50%) rotate(23deg) scaleY(.62); }
+}
 .site-header {
   position: absolute;
   z-index: 50;
