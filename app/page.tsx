@@ -37,6 +37,7 @@ const projects = [
     id: "fieldzen",
     number: "01",
     title: "Fieldzen",
+    caseStudy: "/files/Fieldzen-Case-Study.pdf",
     category: "B2B SaaS product concept",
     tone: "fieldzen",
     descriptor: "Make the moving parts make sense.",
@@ -49,6 +50,7 @@ const projects = [
     id: "linkedin",
     number: "02",
     title: "LinkedIn",
+    caseStudy: "/files/LinkedIn-Case-Study.pdf",
     category: "Independent UX case study",
     tone: "linkedin",
     descriptor: "A clearer path through career moments.",
@@ -61,6 +63,7 @@ const projects = [
     id: "phonepe",
     number: "03",
     title: "PhonePe",
+    caseStudy: null,
     category: "Independent UX case study",
     tone: "phonepe",
     descriptor: "Less uncertainty around a payment.",
@@ -166,13 +169,13 @@ export default function Home() {
           <div className="projects-grid">
             {projects.map((project) => (
               <article className={`project-card project-${project.tone}`} id={project.id} key={project.id} data-reveal>
-                <div className={`project-cover cover-${project.tone}`} aria-hidden={project.id !== "fieldzen"}>
-                  {project.id === "fieldzen" && <><span className="cover-index">FIELD NOTES / 01</span><div className="fieldzen-word">Field<span>zen</span></div><div className="fieldzen-path"><i></i><i></i><i></i><b>JOB</b><b>TEAM</b><b>DONE</b></div><span className="cover-scribble">work in<br />motion ↗</span><a className="project-cover-link" href="/files/Fieldzen-Case-Study.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open the Fieldzen case study PDF in a new tab"></a></>}
+                <div className={`project-cover cover-${project.tone}`} aria-hidden={!project.caseStudy}>
+                  {project.id === "fieldzen" && <><span className="cover-index">FIELD NOTES / 01</span><div className="fieldzen-word">Field<span>zen</span></div><div className="fieldzen-path"><i></i><i></i><i></i><b>JOB</b><b>TEAM</b><b>DONE</b></div><span className="cover-scribble">work in<br />motion ↗</span></>}
                   {project.id === "linkedin" && <><span className="cover-index">UX AUDIT / 02</span><div className="linkedin-ring"><span>PROFILE</span><span>TRUST</span><span>STATUS</span></div><div className="cover-stamp">LINKED<br />IN / OUT</div><span className="cover-scribble">make the<br />next step clear</span></>}
-                  {project.id === "phonepe" && <><span className="cover-index">PAYMENT STUDY / 03</span><div className="phonepe-sun"><span>PAYMENT<br />IN MOTION</span></div><div className="payment-lines"><i></i><i></i><i></i></div><span className="cover-scribble">clear status.<br />calm mind.</span></>}
+                  {project.id === "phonepe" && <><span className="cover-index">PAYMENT STUDY / 03</span><div className="phonepe-sun"><span>PAYMENT<br />IN MOTION</span></div><div className="payment-lines"><i></i><i></i><i></i></div><span className="cover-scribble">clear status.<br />calm mind.</span></>}{project.caseStudy && <a className="project-cover-link" href={project.caseStudy} target="_blank" rel="noopener noreferrer" aria-label={`Open the ${project.title} case study PDF in a new tab`}></a>}
                 </div>
                 <div className="project-meta"><span>{project.category}</span><span>{project.number} / 03</span></div>
-                <h3>{project.id === "fieldzen" ? <a className="project-title-link" href="/files/Fieldzen-Case-Study.pdf" target="_blank" rel="noopener noreferrer">{project.title} <span aria-hidden="true">↗</span></a> : project.title}</h3>
+                <h3>{project.caseStudy ? <a className="project-title-link" href={project.caseStudy} target="_blank" rel="noopener noreferrer">{project.title} <span aria-hidden="true">↗</span></a> : project.title}</h3>
                 <p className="project-descriptor">{project.descriptor}</p>
                 <details className="case-note">
                   <summary><span>Open case note</span><span className="summary-icon" aria-hidden="true">+</span></summary>
