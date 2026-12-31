@@ -4,6 +4,22 @@ export default function WelcomeScreen() {
       <summary className="welcome-screen__enter" aria-label="Enter Shubham Anand's portfolio">
         <span>Enter portfolio</span><span aria-hidden="true">↘</span>
       </summary>
+      <figure className="welcome-screen__film">
+        <span className="welcome-screen__film-tag">Moving note / 01</span>
+        <video
+          className="welcome-screen__film-video"
+          playsInline
+          controls
+          preload="auto"
+          aria-label="Welcome video from Shubham Anand"
+        >
+          <source src="/videos/welcome-video.mp4" type="video/mp4" />
+          Your browser does not support embedded video.
+        </video>
+        <figcaption className="welcome-screen__film-caption">
+          <span>A personal hello</span><span aria-hidden="true">↗</span>
+        </figcaption>
+      </figure>
       <div className="welcome-screen__inner">
         <header className="welcome-screen__top">
           <span className="welcome-screen__mark" aria-hidden="true">SA</span>
