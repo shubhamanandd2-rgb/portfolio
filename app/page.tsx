@@ -251,6 +251,9 @@ export default function Home() {
             <p className="contact-overline">FULL-TIME · INTERNSHIP · FREELANCE</p>
             <h2 id="contact-title">Let&apos;s make<br />something <em>matter.</em></h2>
             <a className="contact-email" href="mailto:shubhamanandd2@gmail.com">shubhamanandd2@gmail.com <span aria-hidden="true">↗</span></a>
+            <a className="contact-phone" href="tel:9523812053" aria-label="Call 9523812053">
+              <span>Wanna talk more? Call me:</span><strong>9523812053</strong><span aria-hidden="true">↗</span>
+            </a>
           </div>
           <div className="contact-details">
             <div><span>BASED IN</span><strong>Patna, Bihar, India</strong></div>
