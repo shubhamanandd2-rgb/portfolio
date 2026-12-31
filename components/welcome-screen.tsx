@@ -4,17 +4,6 @@ export default function WelcomeScreen() {
       <summary className="welcome-screen__enter" aria-label="Enter Shubham Anand's portfolio">
         <span>Enter portfolio</span><span aria-hidden="true">↘</span>
       </summary>
-      <video
-        className="welcome-screen__character"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-        aria-label="Looping transparent welcome character"
-      >
-        <source src="/videos/welcome-character.webm" type="video/webm" />
-      </video>
       <div className="welcome-screen__inner">
         <header className="welcome-screen__top">
           <span className="welcome-screen__mark" aria-hidden="true">SA</span>
