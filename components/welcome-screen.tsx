@@ -8,6 +8,9 @@ export default function WelcomeScreen() {
         <span className="welcome-screen__film-tag">Moving note / 01</span>
         <video
           className="welcome-screen__film-video"
+          autoPlay
+          muted
+          loop
           playsInline
           controls
           preload="auto"
